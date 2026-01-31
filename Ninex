@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NineX Coin Presale</title>
+
+<script src="https://cdn.jsdelivr.net/npm/web3@1.10.0/dist/web3.min.js"></script>
+
+<style>
+:root {
+  --primary:#6c2cff;
+  --accent:#00ffd5;
+  --bg:#070712;
+  --card:#18182b;
+  --text:#fff;
+  --muted:#b3b3c6;
+}
+
+* {box-sizing:border-box;font-family:Segoe UI,sans-serif}
+body {margin:0;background:radial-gradient(circle at top,#1a1a40,#070712);color:var(--text)}
+
+.container {max-width:1200px;margin:auto;padding:40px 20px}
+h1,h2,h3 {margin-bottom:10px}
+p {color:var(--muted)}
+
+.hero {text-align:center;padding:80px 20px}
+.hero h1 {font-size:3rem}
+.hero span {color:var(--accent)}
+
+.btn {
+  display:inline-block;
+  padding:14px 35px;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  color:#000;
+  border-radius:30px;
+  font-weight:bold;
+  cursor:pointer;
+  border:none;
+}
+
+.stats {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+  margin-top:40px;
+}
+
+.stat {
+  background:var(--card);
+  padding:25px;
+  border-radius:16px;
+  text-align:center;
+}
+
+.stat h2 {color:var(--accent)}
+
+.card {
+  background:var(--card);
+  padding:30px;
+  border-radius:20px;
+  box-shadow:0 20px 40px rgba(0,0,0,.5);
+}
+
+.presale-box {
+  max-width:500px;
+  margin:80px auto;
+  text-align:center;
+}
+
+input {
+  width:100%;
+  padding:14px;
+  margin-bottom:15px;
+  border:none;
+  border-radius:10px;
+  background:#0e0e1f;
+  color:white;
+}
+
+.progress-bar {
+  width:100%;
+  background:#0e0e1f;
+  border-radius:10px;
+  overflow:hidden;
+  margin:20px 0;
+}
+
+.progress {
+  height:14px;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  width:35%;
+}
+
+.countdown {
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  margin-top:20px;
+}
+
+.time-box {
+  background:#0e0e1f;
+  padding:10px 15px;
+  border-radius:10px;
+  min-width:70px;
+}
+
+.roadmap {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+  margin-top:40px;
+}
+
+footer {
+  text-align:center;
+  padding:30px;
+  color:var(--muted);
+  border-top:1px solid rgba(255,255,255,.1);
+}
+</
